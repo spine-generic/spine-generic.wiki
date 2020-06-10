@@ -2,10 +2,10 @@
   
   ```find . -name '.DS_Store' -type f -delete```
 
-- Upload using aws command:
+- Upload using openneuro command:
 
-  ```ALEX TODO```
+  ```openneuro upload -i --dataset ds001919 ~/duke/sct_testing/bids/spineGeneric_multiSubjects > log_upload-yyyymmdd-hhmm.txt```
 
 - Save log file in new release of this repository. The tag of the repository should be the same release as in openeuro
 
-- create new snapshot
+- Create new snapshot.When prompted to list changes, indicate the changes that occured in the new version. Click once on submit (There's no progress bar, you'll have to wait for the webpage to redirect to the new snapshot version. Do not reclick on the button, because it might halt/block the snapshot.)
