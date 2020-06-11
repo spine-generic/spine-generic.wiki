@@ -1,3 +1,5 @@
+- Make sure you have the latest version of dataset_description.json and CHANGES in the local folder.
+- To update Authors, please use the field Authors in dataset_description.json
 - Remove the .DS_Store files before uploading:
   
   ```find . -name '.DS_Store' -type f -delete```
