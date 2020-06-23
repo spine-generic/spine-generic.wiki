@@ -9,5 +9,10 @@ sudo npm install -g openneuro-cli
 Note: openneuro-cli is installed on `rosenberg`.
 
 # Configure authentification for client
-Run the command : `openneuro login`
-Copy & paste the API key from openneuro website. You need to connect with the `spinalcordmri@gmail.com` account. Click on you avatar (top right), obtain an API key.
+- Run:
+~~~
+openneuro login
+~~~
+- Connect to openneuro with the `spinalcordmri@gmail.com` account. 
+- Click on your avatar (top right), obtain an API key.
+- Copy & paste the API key from openneuro website. 
