@@ -1,3 +1,4 @@
+- Make sure openneuro cli is properly installed and [configured](https://github.com/sct-pipeline/spine-generic/wiki/Openneuro-cli).
 - Make sure you have the latest version of dataset_description.json and CHANGES in the local folder.
 - To update Authors, please use the field Authors in dataset_description.json
 - Remove the .DS_Store files before uploading:
