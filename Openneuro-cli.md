@@ -10,9 +10,9 @@ Note: openneuro-cli is installed on `rosenberg`.
 
 # Configure authentification for client
 - Run:
-~~~
-openneuro login
-~~~
+  ~~~
+  openneuro login
+  ~~~
 - Connect to openneuro with the `spinalcordmri@gmail.com` account. 
 - Click on your avatar (top right), obtain an API key.
 - Copy & paste the API key from openneuro website. 
