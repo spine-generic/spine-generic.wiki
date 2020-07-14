@@ -4,3 +4,4 @@ Welcome to the spine-generic wiki!
 - [Upload data to OpenNeuro](upload-to-openneuro)
 - [Versioning](versioning)
 - [Build documentation](build-doc)
+- [Running on Compute Canada](compute-canada)
