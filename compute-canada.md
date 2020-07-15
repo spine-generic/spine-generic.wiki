@@ -1,5 +1,6 @@
 This page is a logbook of my experiments with running jobs on Compute Canada, trying to find the best configuration for allocating resources.
 
+### data-single-subject
 ~~~
 #SBATCH --time=0-02:00        # time (DD-HH:MM)
 #SBATCH --ntasks=20           # number of MPI processes
@@ -22,4 +23,17 @@ def-jcohe+           46115600.ex+ 2020-07-14T11:39:54 2020-07-14T12:38:24       
 def-jcohe+    jcohen 45670476     2020-07-08T18:18:12 2020-07-08T18:48:34         20   00:30:22 billing=80,cpu=20,mem=320G,no+   10:07:20                                                      cdr471      0:0            COMPLETED 
 def-jcohe+           45670476.ba+ 2020-07-08T18:18:12 2020-07-08T18:48:34         20   00:30:22         cpu=20,mem=320G,node=1   10:07:20  11860564K  11860564K          0     cdr471          cdr471      0:0            COMPLETED 
 def-jcohe+           45670476.ex+ 2020-07-08T18:18:12 2020-07-08T18:48:35         20   00:30:23 billing=80,cpu=20,mem=320G,no+   10:07:40        96K        96K          0     cdr471          cdr471      0:0            COMPLETED 
+~~~
+
+### data-multi-subject
+~~~
+#SBATCH --time=0-05:00        # time (DD-HH:MM)
+#SBATCH --ntasks=250          # number of MPI processes
+#SBATCH --mem-per-cpu=16384   # memory; default unit is megabytes
+
+   Account      User        JobID               Start                 End  AllocCPUS    Elapsed                      AllocTRES    CPUTime     AveRSS     MaxRSS MaxRSSTask MaxRSSNode        NodeList ExitCode                State 
+---------- --------- ------------ ------------------- ------------------- ---------- ---------- ------------------------------ ---------- ---------- ---------- ---------- ---------- --------------- -------- -------------------- 
+def-jcohe+    jcohen 46139273     2020-07-14T21:03:27 2020-07-15T01:04:16        250   04:00:49 billing=1000,cpu=250,mem=4000+ 41-19:24:10                                             cdr[1764-1765,+    0:125        OUT_OF_MEMORY 
+def-jcohe+           46139273.ba+ 2020-07-14T21:03:27 2020-07-15T01:04:16          1   04:00:49           cpu=1,mem=16G,node=1   04:00:49  16578593K  16578593K          0    cdr1764         cdr1764    0:125        OUT_OF_MEMORY 
+def-jcohe+           46139273.ex+ 2020-07-14T21:03:27 2020-07-15T01:04:19        250   04:00:52 billing=1000,cpu=250,mem=4000+ 41-19:36:40     416329       575K          2    cdr1767 cdr[1764-1765,+      0:0            COMPLETED 
 ~~~
