@@ -57,3 +57,28 @@ total        used        free      shared  buff/cache   available
 Mem:         515913       80352      411533        2416       24027      430505
 Swap:             0           0           0
 ~~~
+
+niagara
+~~~
+#SBATCH --time=0-09:00        # time (DD-HH:MM)
+#SBATCH --nodes=4
+#SBATCH --cpus-per-task=80   # number of OpenMP processes
+
+       JobID      User         Account AllocNodes               Start                 End    Elapsed                      AllocTRES    CPUTime        NodeList ExitCode       State 
+------------ --------- --------------- ---------- ------------------- ------------------- ---------- ------------------------------ ---------- --------------- -------- ----------- 
+     3713484    jcohen      def-jcohen          4 2020-07-16T12:07:14 2020-07-16T15:12:10   03:04:56     billing=160,cpu=320,node=4 41-02:18:40 nia[0040,0060,+      0:0   COMPLETED 
+3713484.bat+                def-jcohen          1 2020-07-16T12:07:14 2020-07-16T15:12:10   03:04:56            cpu=80,mem=0,node=1 10-06:34:40         nia0040      0:0   COMPLETED 
+3713484.ext+                def-jcohen          4 2020-07-16T12:07:14 2020-07-16T15:12:10   03:04:56     billing=160,cpu=320,node=4 41-02:18:40 nia[0040,0060,+      0:0   COMPLETED 
+
+Log from one subject:
+OS: linux (Linux-3.10.0-957.27.2.el7.x86_64-x86_64-with-centos-7.6.1810-Core)
+CPU cores: Available: 80, Used by SCT: 1
+RAM: MemTotal:       197698400 kB
+total        used        free      shared  buff/cache   available
+Mem:         193064       37345      125875       29052       29844      125520
+Swap:             0           0           0
+
+Memory issue:
+MemoryError: Unable to allocate 600. MiB for an array with shape (384, 640, 320) and data type float64
+
+~~~
