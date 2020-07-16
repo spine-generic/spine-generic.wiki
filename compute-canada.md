@@ -48,4 +48,12 @@ def-jcohe+           46139273.ex+ 2020-07-14T21:03:27 2020-07-15T01:04:19       
 def-jcohe+    jcohen 46189141     2020-07-15T18:09:53 2020-07-15T20:46:44         40   02:36:51 billing=160,cpu=40,mem=640G,n+ 4-08:34:00                                             cdr[783,787,81+    0:125        OUT_OF_MEMORY 
 def-jcohe+           46189141.ba+ 2020-07-15T18:09:53 2020-07-15T20:46:44          3   02:36:51           cpu=3,mem=48G,node=1   07:50:33  41430699K  41430699K          0     cdr783          cdr783    0:125        OUT_OF_MEMORY 
 def-jcohe+           46189141.ex+ 2020-07-15T18:09:53 2020-07-15T20:47:03         40   02:37:10 billing=160,cpu=40,mem=640G,n+ 4-08:46:40     223641       502K          3     cdr813 cdr[783,787,81+      0:0            COMPLETED 
+
+Log from one subject:
+OS: linux (Linux-3.10.0-1062.12.1.el7.x86_64-x86_64-with-centos-7.7.1908-Core)
+CPU cores: Available: 32, Used by SCT: 1
+RAM: MemTotal:       528295492 kB
+total        used        free      shared  buff/cache   available
+Mem:         515913       80352      411533        2416       24027      430505
+Swap:             0           0           0
 ~~~
