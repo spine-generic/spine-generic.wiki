@@ -37,3 +37,15 @@ def-jcohe+    jcohen 46139273     2020-07-14T21:03:27 2020-07-15T01:04:16       
 def-jcohe+           46139273.ba+ 2020-07-14T21:03:27 2020-07-15T01:04:16          1   04:00:49           cpu=1,mem=16G,node=1   04:00:49  16578593K  16578593K          0    cdr1764         cdr1764    0:125        OUT_OF_MEMORY 
 def-jcohe+           46139273.ex+ 2020-07-14T21:03:27 2020-07-15T01:04:19        250   04:00:52 billing=1000,cpu=250,mem=4000+ 41-19:36:40     416329       575K          2    cdr1767 cdr[1764-1765,+      0:0            COMPLETED 
 ~~~
+
+~~~
+#SBATCH --time=0-09:00        # time (DD-HH:MM)
+#SBATCH --ntasks=40           # number of MPI processes
+#SBATCH --mem-per-cpu=16384   # memory; default unit is megabytes
+
+   Account      User        JobID               Start                 End  AllocCPUS    Elapsed                      AllocTRES    CPUTime     AveRSS     MaxRSS MaxRSSTask MaxRSSNode        NodeList ExitCode                State 
+---------- --------- ------------ ------------------- ------------------- ---------- ---------- ------------------------------ ---------- ---------- ---------- ---------- ---------- --------------- -------- -------------------- 
+def-jcohe+    jcohen 46189141     2020-07-15T18:09:53 2020-07-15T20:46:44         40   02:36:51 billing=160,cpu=40,mem=640G,n+ 4-08:34:00                                             cdr[783,787,81+    0:125        OUT_OF_MEMORY 
+def-jcohe+           46189141.ba+ 2020-07-15T18:09:53 2020-07-15T20:46:44          3   02:36:51           cpu=3,mem=48G,node=1   07:50:33  41430699K  41430699K          0     cdr783          cdr783    0:125        OUT_OF_MEMORY 
+def-jcohe+           46189141.ex+ 2020-07-15T18:09:53 2020-07-15T20:47:03         40   02:37:10 billing=160,cpu=40,mem=640G,n+ 4-08:46:40     223641       502K          3     cdr813 cdr[783,787,81+      0:0            COMPLETED 
+~~~
