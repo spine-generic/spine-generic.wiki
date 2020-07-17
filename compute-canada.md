@@ -1,6 +1,7 @@
 This page is a logbook of my experiments with running jobs on Compute Canada, trying to find the best configuration for allocating resources.
 
 ### data-single-subject
+#### experiment 1
 ~~~
 #SBATCH --time=0-02:00        # time (DD-HH:MM)
 #SBATCH --ntasks=20           # number of MPI processes
@@ -13,6 +14,7 @@ def-jcohe+           46115600.ba+ 2020-07-14T11:39:54 2020-07-14T12:38:24       
 def-jcohe+           46115600.ex+ 2020-07-14T11:39:54 2020-07-14T12:38:24         20   00:58:30 billing=40,cpu=20,mem=160G,no+   19:30:00    247.50K       285K          1     cdr699    cdr[669,699]      0:0            COMPLETED 
 ~~~
 
+#### experiment 2
 ~~~
 #SBATCH --time=0-01:00        # time (DD-HH:MM)
 #SBATCH --ntasks=20           # number of MPI processes
@@ -26,6 +28,7 @@ def-jcohe+           45670476.ex+ 2020-07-08T18:18:12 2020-07-08T18:48:35       
 ~~~
 
 ### data-multi-subject
+#### multi-cedar-ntasks250-mempercpu16384
 ~~~
 #SBATCH --time=0-05:00        # time (DD-HH:MM)
 #SBATCH --ntasks=250          # number of MPI processes
@@ -38,6 +41,7 @@ def-jcohe+           46139273.ba+ 2020-07-14T21:03:27 2020-07-15T01:04:16       
 def-jcohe+           46139273.ex+ 2020-07-14T21:03:27 2020-07-15T01:04:19        250   04:00:52 billing=1000,cpu=250,mem=4000+ 41-19:36:40     416329       575K          2    cdr1767 cdr[1764-1765,+      0:0            COMPLETED 
 ~~~
 
+#### multi-cedar-ntasks40-mempercpu16384
 ~~~
 #SBATCH --time=0-09:00        # time (DD-HH:MM)
 #SBATCH --ntasks=40           # number of MPI processes
@@ -58,7 +62,7 @@ Mem:         515913       80352      411533        2416       24027      430505
 Swap:             0           0           0
 ~~~
 
-niagara
+#### multi-niagara-nodes4-cpus80
 ~~~
 #SBATCH --time=0-09:00        # time (DD-HH:MM)
 #SBATCH --nodes=4
