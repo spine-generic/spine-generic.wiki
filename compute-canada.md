@@ -82,7 +82,6 @@ total        used        free      shared  buff/cache   available
 Mem:         193064       37345      125875       29052       29844      125520
 Swap:             0           0           0
 
-Memory issue:
+Observed in a few subjects:
 MemoryError: Unable to allocate 600. MiB for an array with shape (384, 640, 320) and data type float64
-
 ~~~
