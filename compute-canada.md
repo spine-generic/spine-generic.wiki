@@ -182,3 +182,15 @@ Started at 12h07m40s: sub-tehranS03. See log file /scratch/j/jcohen/jcohen/resul
 MemoryError: Unable to allocate 1.30 GiB for an array with shape (58232983, 3) and data type int64
 --> job canceled by user
 ~~~
+
+#### multi-niagara-nodes4-cpus20
+
+~~~
+#SBATCH --time=0-09:00        # time (DD-HH:MM)
+#SBATCH --nodes=4
+#SBATCH --cpus-per-task=20    # number of OpenMP processes
+
+MemoryError: 
+--> job canceled by user
+~~~
+
