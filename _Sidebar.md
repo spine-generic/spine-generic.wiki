@@ -1,3 +1,5 @@
+![SpinalCordToolbox](https://github.com/spine-generic/spine-generic/blob/master/docs/_static/logo_spinegeneric.png)
+
   * [Home](./Home)
   * [build doc](./build-doc)
   * [compute canada](./compute-canada)
