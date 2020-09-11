@@ -2,6 +2,7 @@
   * [build doc](./build-doc)
   * [compute canada](./compute-canada)
   * [git annex](./git-annex)
+    * [Add users to AWS](./git-annex%3A-Add-users-to-AWS)
   * [versioning](./versioning)
 
 
