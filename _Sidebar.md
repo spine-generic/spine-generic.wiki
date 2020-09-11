@@ -6,7 +6,6 @@
     * [Compute Canada](./git-annex%3A-Compute-Canada)
     * [Notes](./git-annex%3A-Notes)
     * [Troubleshooting](./git-annex%3A-Troubleshooting)
-    * [Upload new data](./git-annex%3A-Upload-new-data)
   * [versioning](./versioning)
 
 
