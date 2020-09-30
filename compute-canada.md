@@ -2,7 +2,7 @@
 
 ````bash
 # activate python
-module load python/3.6
+module load python/3.7
 # create virtual environment
 virtualenv NAME_VENV
 # activate it
