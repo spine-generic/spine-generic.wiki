@@ -1,3 +1,18 @@
+# Load environment
+
+````bash
+# activate python
+module load python/3.6
+# create virtual environment
+virtualenv NAME_VENV
+# activate it
+source NAME_VENV/bin/activate
+# deactivate
+deactivate
+````
+
+# Logbook
+
 This page is a logbook of my experiments with running jobs on Compute Canada, trying to find the best configuration for allocating resources.
 
 ### data-single-subject
