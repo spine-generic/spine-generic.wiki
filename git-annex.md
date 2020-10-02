@@ -7,7 +7,7 @@ The following documentation applies to these repositories:
 To submit changes -- new images and/or manual ground truths (e.g., spinal cord segmentations, disc labels, etc.) -- please fork the dataset repository and submit a pull request.
 The process is a little bit unusual because of the existence of `git-annex` and Amazon S3 in the mix.
 
-The procedure below applies to "data-multi-subject". If you are working on another database, just replace the name with the correct repository name.
+The procedure below uses the syntax for the "data-multi-subject". If you are working on another database, just replace the name with the correct repository name.
 
 ## If you are a member of the lab
 
