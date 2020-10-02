@@ -4,12 +4,19 @@ The following documentation applies to these repositories:
 - https://github.com/spine-generic/data-single-subject
 - https://github.com/spine-generic/data-multi-subject
 
-To submit changes -- new images and/or manual ground truths (e.g., spinal cord segmentations, disc labels, etc.) -- please fork the dataset repository and submit a pull request.
-The process is a little bit unusual because of the existence of `git-annex` and Amazon S3 in the mix.
+To submit changes -- update `participants.tsv` table, new images and/or manual ground truths (e.g., spinal cord segmentations, disc labels, etc.) -- please fork the dataset repository and submit a pull request. 
+
+Depending if you would like to update text files (eg: `participants.tsv`) or images/ground truths, the process is different because of the existence of `git-annex` and Amazon S3 in the mix.
+
+## Text files (`*.txt`, `*.json`, `*.tsv`, etc.)
+
+XXX
+
+## Images (`*.nii.gz`)
+
+Contributing to images is only possible to members of the NeuroPoly lab (we are [working on a strategy](https://github.com/spine-generic/data-multi-subject/issues/3) for non-members). 
 
 The procedure below uses the syntax for the "data-multi-subject". If you are working on another database, just replace the name with the correct repository name.
-
-## If you are a member of the lab
 
 1. Contact [@jcohenadad](https://github.com/jcohenadad) to get Amazon S3 credentials to the cloud storage used for the NifTi files.
 ```
@@ -44,9 +51,3 @@ git commit
   ```  
 
 8. Go to https://github.com/yourusername/data-multi-subject and click the Pull Request button.
-
-## If you are an external contributor.
-
-We haven't yet worked out the best way to support this. See: https://github.com/spine-generic/data-multi-subject/issues/3
-
-
