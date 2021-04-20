@@ -8,46 +8,85 @@ To submit changes -- update `participants.tsv` table, new images and/or manual g
 
 Depending if you would like to update text files (eg: `participants.tsv`) or images/ground truths, the process is different because of the existence of `git-annex` and Amazon S3 in the mix.
 
-## Text files (`*.txt`, `*.json`, `*.tsv`, etc.)
+## Metadata (`*.txt`, `*.json`, `*.tsv`, etc.)
 
-XXX
+For these files, you may use the usual git workflow.
+
+1. (if not a member of the project) Click the 'Fork' button on the datasetFork the dataset
+
+1. Download from your copy
+
+    ```
+    git clone git@github.com:yourusername/data-multi-subject.git
+    cd data-multi-subject/
+    ```
+
+2. Start a branch
+
+    ```
+    git checkout -b your-changes
+    ```
+
+2. Make your changes.
+
+3. Publish
+
+    ```
+    git add .
+    git commit
+    git push
+    ```
+
+4. Submit a Pull Request to the project.
 
 ## Images (`*.nii.gz`)
 
-Contributing to images is only possible to members of the NeuroPoly lab (we are [working on a strategy](https://github.com/spine-generic/data-multi-subject/issues/3) for non-members). 
+> ⚠️ Contributing to images directly is only possible to members of the NeuroPoly lab (we are [working on a strategy](https://github.com/spine-generic/data-multi-subject/issues/3) for non-members).
 
 The procedure below uses the syntax for the "data-multi-subject". If you are working on another database, just replace the name with the correct repository name.
 
-1. Contact [@jcohenadad](https://github.com/jcohenadad) to get Amazon S3 credentials to the cloud storage used for the NifTi files.
-```
-export AWS_ACCESS_KEY_ID="..." AWS_SECRET_ACCESS_KEY="..."
-```
+1. Contact [@jcohenadad](https://github.com/jcohenadad) to get Github and Amazon S3 access.
 
-2. Fork this repository.
-3. Add your fork as a remote:
-```
-# in your local copy, assuming you already followed the download instructions in README.md
-git remote add yourusername git@github.com:yourusername/data-multi-subject.git
-git annex sync yourusername
-```
-4. Start a branch:
-```
-git checkout -b your-changes
-```
-5. Make your changes. Use the usual git commands (`git add -u`, `git add [filename]`, `git rm [filename]`, etc) to apply them.
-6. Commit them as usual to git:
-```
-git commit
-```
-7. Publish:
-- If you are using a fork:
-  ```
-  git annex sync --content amazon
-  git annex sync yourusername
-  ```
-- If you have cloned this repository (for admin only)
-  ```
-  git annex sync --content
-  ```  
+    1. On Github you should be a member of the dataset's repository
+    2. The Amazon credentials are for cloud storage used for the NifTi files.
 
-8. Go to https://github.com/yourusername/data-multi-subject and click the Pull Request button.
+        You will need to provide your AWS credentials to `git-annex` by running
+
+        ```
+        export AWS_ACCESS_KEY_ID="..." AWS_SECRET_ACCESS_KEY="..."
+        ```
+
+        before uploading with `git annex copy`.
+
+2. Download the current version of the dataset, if not already done from a previous time:
+
+    ```
+    git clone git@github.com:spine-generic/data-multi-subject.git
+    ```
+
+2. Start a branch:
+
+    ```
+    git checkout -b your-changes
+    ```
+
+3. Make your changes. Use the usual git commands (`git add -u`, `git add [filename]`, `git rm [filename]`) to apply them.
+
+4. Commit them as usual to git:
+
+    ```
+    git commit
+    ```
+
+5. Publish:
+
+    ```
+    git annex copy --to amazon  # upload data to the amazon mirror
+    git annex sync --only-annex # upload mirror contents
+    git push                    # upload your branch
+    ```
+
+8. `git push` will usually give you a link to make a Pull Request. If you miss it, go to the project's page at https://github.com/spine-generic/data-multi-subject and click the Pull Request button.
+
+
+    > ⚠️ Remember to use a different link if you're working on a different dataset
