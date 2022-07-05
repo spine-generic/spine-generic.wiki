@@ -50,6 +50,8 @@ The procedure below uses the syntax for the "data-multi-subject". If you are wor
     1. On Github you should be a member of the dataset's repository
     2. The Amazon credentials are for cloud storage used for the NifTi files.
 
+        The amazon user must have been created by the administrator with the `READ_WRITE_S3_data-multi-subject---spine-generic---neuropoly` IAM policy attached.
+
         You will need to provide your AWS credentials to `git-annex` by running
 
         ```
