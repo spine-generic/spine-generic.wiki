@@ -12,7 +12,7 @@ Depending if you would like to update text files (eg: `participants.tsv`) or ima
 
 For these files, you may use the usual git workflow.
 
-1. (if not a member of the project) Click the 'Fork' button on the datasetFork the dataset
+1. (if not a member of the project) Click the 'Fork' button on the dataset
 
 1. Download from your copy
 
@@ -86,7 +86,9 @@ The procedure below uses the syntax for the "data-multi-subject". If you are wor
 5. Publish:
 
     ```
+    git annex enableremote amazon public=no            # enable write access just for you
     git annex copy --to amazon                         # upload data to the amazon mirror
+    git annex enableremote amazon public=yes           # re-enable read access for everyone else
     git annex sync --no-content --only-annex --cleanup # upload mirror contents
     git push                                           # upload your branch
     git push origin git-annex:git-annex                # upload the changes to the git-annex
