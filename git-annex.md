@@ -49,9 +49,8 @@ For these files, you may use the usual git workflow.
 
 The procedure below uses the syntax for the "data-multi-subject". If you are working on another database, just replace the name with the correct repository name.
 
-1. Contact [@jcohenadad](https://github.com/jcohenadad) to get Github and Amazon S3 access.
+1. Contact [@jcohenadad](https://github.com/jcohenadad) to get Amazon S3 and GitHub access.
 
-    1. On Github you should be a member of the dataset's repository
     2. The Amazon credentials are for cloud storage used for the NifTi files.
 
         The amazon user must have been created (by the administrator) with the appropriate IAM policy(s) attached:
@@ -66,6 +65,10 @@ The procedure below uses the syntax for the "data-multi-subject". If you are wor
         ```
 
         before uploading with `git annex copy`.
+
+    1. Github you should be a contributor member of the dataset's repository.
+
+        This is needed because you need to write to the `git-annex` branch **in this repository** to publish the new/changed images.
 
 2. Download the current version of the dataset, if not already done from a previous time:
 
