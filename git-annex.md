@@ -93,11 +93,11 @@ The procedure below uses the syntax for the "data-multi-subject". If you are wor
 5. Publish:
 
     ```
-    git annex enableremote amazon public=no            # enable write access just for you
-    git annex copy --to amazon                         # upload data to the amazon mirror
-    git annex enableremote amazon public=yes           # re-enable read access for everyone else
-    git annex sync --no-content --only-annex --cleanup # upload annex metadata
-    git push                                           # upload your branch
+    git annex enableremote amazon public=no   # enable write access just for you
+    git annex copy --to amazon                # upload data to the amazon mirror
+    git annex enableremote amazon public=yes  # re-enable read access for everyone else
+    git annex sync --no-content --only-annex  # upload annex metadata
+    git push                                  # upload your branch
     ```
 
 8. `git push` will usually give you a link to make a Pull Request. If you miss it, go to the project's page at https://github.com/spine-generic/data-multi-subject and click the Pull Request button.
