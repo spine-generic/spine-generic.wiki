@@ -58,7 +58,7 @@ The procedure below uses the syntax for the "data-multi-subject". If you are wor
         * `READ_WRITE_S3_data-single-subject---spine-generic---neuropoly`
         * `READ_WRITE_S3_data-multi-subject---spine-generic---neuropoly`
 
-        You will need to provide your AWS credentials to `git-annex` by running
+        You will need to provide your AWS credentials (`user menu in the top right corner` --> `Security credentials` --> scroll down to the `Access keys` section and create a new access key) to `git-annex` by running
 
         ```
         export AWS_ACCESS_KEY_ID="..." AWS_SECRET_ACCESS_KEY="..."
