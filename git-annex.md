@@ -45,7 +45,7 @@ For these files, you may use the usual git workflow.
 
 ## Images (`*.nii.gz`)
 
-> ⚠️ Contributing to images directly is only possible to members of the NeuroPoly lab (we are [working on a strategy](https://github.com/spine-generic/data-multi-subject/issues/3) for non-members).
+> ⚠️ Contributing to images (and also to labels under `derivatives`) directly is only possible to members of the NeuroPoly lab (we are [working on a strategy](https://github.com/spine-generic/data-multi-subject/issues/3) for non-members).
 
 The procedure below uses the syntax for the "data-multi-subject". If you are working on another database, just replace the name with the correct repository name.
 
