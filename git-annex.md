@@ -8,6 +8,8 @@ To submit changes -- update `participants.tsv` table, new images and/or manual g
 
 Depending if you would like to update text files (eg: `participants.tsv`) or images/ground truths, the process is different because of the existence of `git-annex` and Amazon S3 in the mix.
 
+All new data should be added in the `sourcedata` folder. Then the script `process_data.sh` will be run to include the preprocessed images in the root folder.
+
 ## Prerequisites
 
 You need `git` and `git-annex` installed. See our [install cheatsheet](https://intranet.neuro.polymtl.ca/geek-tips/git-annex.html#installation) for details, and pay attention to [the config settings](https://intranet.neuro.polymtl.ca/geek-tips/git-annex.html#global-git-config).
