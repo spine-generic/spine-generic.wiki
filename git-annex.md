@@ -8,7 +8,7 @@ To submit changes -- update `participants.tsv` table, new images and/or manual g
 
 Depending if you would like to update text files (eg: `participants.tsv`) or images/ground truths, the process is different because of the existence of `git-annex` and Amazon S3 in the mix.
 
-All new data should be added in the `sourcedata` folder. Then the script `process_data.sh` will be run to include the preprocessed images in the root folder.
+All new data should be added in the `sourcedata` folder. Then the script [process_data.sh](https://github.com/spine-generic/spine-generic/blob/v2.8/process_data.sh) will be run to include the preprocessed images in the root folder.
 
 ## Prerequisites
 
