@@ -51,58 +51,51 @@ For these files, you may use the usual git workflow.
 
 The procedure below uses the syntax for the "data-multi-subject". If you are working on another database, just replace the name with the correct repository name.
 
-1. Contact [@jcohenadad](https://github.com/jcohenadad) to get Amazon S3 and GitHub access.
+1. Contact [@jcohenadad](https://github.com/jcohenadad) to get GitHub access, and AllianceCan credentials for the [Arbutus Object Store](https://docs.alliancecan.ca/wiki/Arbutus_object_storage#Establishing_access_to_your_Arbutus_Object_Store) for the "def-jcohen-dev" project.
 
-    2. The Amazon credentials are for cloud storage used for the NifTi files.
+   * For Github, you should be a contributor member of the dataset's repository.
 
-        The amazon user must have been created (by the administrator) with the appropriate IAM policy(s) attached:
+     This is needed because you need to write to the `git-annex` branch **in this repository** to publish the new/changed images.
 
-        * `READ_WRITE_S3_data-single-subject---spine-generic---neuropoly`
-        * `READ_WRITE_S3_data-multi-subject---spine-generic---neuropoly`
+   * The AllianceCan credentials are for cloud storage used for the NifTi files.
 
-        You will need to provide your AWS credentials (`user menu in the top right corner` --> `Security credentials` --> scroll down to the `Access keys` section and create a new access key) to `git-annex` by running
+     You will need to provide your AllianceCan credentials (a pair of 32-hex-digit strings) to `git-annex` by running
 
-        ```
-        export AWS_ACCESS_KEY_ID="..." AWS_SECRET_ACCESS_KEY="..."
-        ```
+     ```
+     export AWS_ACCESS_KEY_ID="..." AWS_SECRET_ACCESS_KEY="..."
+     ```
 
-        before uploading with `git annex copy`.
-
-    1. Github you should be a contributor member of the dataset's repository.
-
-        This is needed because you need to write to the `git-annex` branch **in this repository** to publish the new/changed images.
+     before enabling the `git-annex` remote. (This only needs to be done once per repository, because `git-annex` will store the credentials internally.)
 
 2. Download the current version of the dataset, if not already done from a previous time:
 
     ```
     git clone git@github.com:spine-generic/data-multi-subject.git
+    cd data-multi-subject
     ```
 
-2. Start a branch:
+3. Start a branch:
 
-    ```
-    git checkout -b your-changes
-    ```
+   ```
+   git checkout -b the-name-of-your-branch
+   ```
 
-3. Make your changes. Use the usual git commands (`git add -u`, `git add [filename]`, `git rm [filename]`) to apply them.
+4. Make your changes. Use the usual git commands (`git add -u`, `git add [filename]`, `git rm [filename]`) to apply them.
 
-4. Commit them as usual to git:
+5. Commit them as usual to git:
 
-    ```
-    git commit
-    ```
+   ```
+   git commit
+   ```
 
-5. Publish:
+6. Publish:
 
-    ```
-    git annex enableremote amazon public=no   # enable write access just for you
-    git annex copy --to amazon                # upload data to the amazon mirror
-    git annex enableremote amazon public=yes  # re-enable read access for everyone else
-    git annex sync --no-content --only-annex  # upload annex metadata
-    git push                                  # upload your branch
-    ```
+   ```
+   git annex enableremote computecanada-private       # if not already done
+   git annex copy --all --to computecanada-private    # upload image files to AllianceCan
+   git push origin the-name-of-your-branch git-annex  # push both branches!
+   ```
 
-8. `git push` will usually give you a link to make a Pull Request. If you miss it, go to the project's page at https://github.com/spine-generic/data-multi-subject and click the Pull Request button.
+7. `git push` will usually give you a link to make a Pull Request. If you miss it, go to the project's page at https://github.com/spine-generic/data-multi-subject and click the Pull Request button.
 
-
-    > ⚠️ Remember to use a different link if you're working on a different dataset
+   > ⚠️ Remember to use a different link if you're working on a different dataset
